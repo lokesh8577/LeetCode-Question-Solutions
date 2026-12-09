@@ -90,6 +90,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2183-count-array-pairs-divisible-by-k](https://github.com/lokesh8577/LeetCode-Question-Solutions/tree/master/2183-count-array-pairs-divisible-by-k) |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/lokesh8577/LeetCode-Question-Solutions/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
 | [2289-steps-to-make-array-non-decreasing](https://github.com/lokesh8577/LeetCode-Question-Solutions/tree/master/2289-steps-to-make-array-non-decreasing) |
+| [2301-match-substring-after-replacement](https://github.com/lokesh8577/LeetCode-Question-Solutions/tree/master/2301-match-substring-after-replacement) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/lokesh8577/LeetCode-Question-Solutions/tree/master/2333-minimum-sum-of-squared-difference) |
 | [2392-build-a-matrix-with-conditions](https://github.com/lokesh8577/LeetCode-Question-Solutions/tree/master/2392-build-a-matrix-with-conditions) |
 | [2401-longest-nice-subarray](https://github.com/lokesh8577/LeetCode-Question-Solutions/tree/master/2401-longest-nice-subarray) |
@@ -469,6 +470,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2062-count-vowel-substrings-of-a-string](https://github.com/lokesh8577/LeetCode-Question-Solutions/tree/master/2062-count-vowel-substrings-of-a-string) |
 | [2099-find-subsequence-of-length-k-with-the-largest-sum](https://github.com/lokesh8577/LeetCode-Question-Solutions/tree/master/2099-find-subsequence-of-length-k-with-the-largest-sum) |
 | [2183-count-array-pairs-divisible-by-k](https://github.com/lokesh8577/LeetCode-Question-Solutions/tree/master/2183-count-array-pairs-divisible-by-k) |
+| [2301-match-substring-after-replacement](https://github.com/lokesh8577/LeetCode-Question-Solutions/tree/master/2301-match-substring-after-replacement) |
 | [2502-design-memory-allocator](https://github.com/lokesh8577/LeetCode-Question-Solutions/tree/master/2502-design-memory-allocator) |
 | [2554-maximum-number-of-integers-to-choose-from-a-range-i](https://github.com/lokesh8577/LeetCode-Question-Solutions/tree/master/2554-maximum-number-of-integers-to-choose-from-a-range-i) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/lokesh8577/LeetCode-Question-Solutions/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
@@ -665,6 +667,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2047-number-of-valid-words-in-a-sentence](https://github.com/lokesh8577/LeetCode-Question-Solutions/tree/master/2047-number-of-valid-words-in-a-sentence) |
 | [2062-count-vowel-substrings-of-a-string](https://github.com/lokesh8577/LeetCode-Question-Solutions/tree/master/2062-count-vowel-substrings-of-a-string) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/lokesh8577/LeetCode-Question-Solutions/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
+| [2301-match-substring-after-replacement](https://github.com/lokesh8577/LeetCode-Question-Solutions/tree/master/2301-match-substring-after-replacement) |
 | [2380-time-needed-to-rearrange-a-binary-string](https://github.com/lokesh8577/LeetCode-Question-Solutions/tree/master/2380-time-needed-to-rearrange-a-binary-string) |
 | [2409-count-days-spent-together](https://github.com/lokesh8577/LeetCode-Question-Solutions/tree/master/2409-count-days-spent-together) |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/lokesh8577/LeetCode-Question-Solutions/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
@@ -954,6 +957,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/lokesh8577/LeetCode-Question-Solutions/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [1392-longest-happy-prefix](https://github.com/lokesh8577/LeetCode-Question-Solutions/tree/master/1392-longest-happy-prefix) |
+| [2301-match-substring-after-replacement](https://github.com/lokesh8577/LeetCode-Question-Solutions/tree/master/2301-match-substring-after-replacement) |
 ## Hash Function
 |  |
 | ------- |
