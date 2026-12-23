@@ -21,6 +21,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0212-word-search-ii](https://github.com/lokesh8577/LeetCode-Question-Solutions/tree/master/0212-word-search-ii) |
 | [0213-house-robber-ii](https://github.com/lokesh8577/LeetCode-Question-Solutions/tree/master/0213-house-robber-ii) |
 | [0300-longest-increasing-subsequence](https://github.com/lokesh8577/LeetCode-Question-Solutions/tree/master/0300-longest-increasing-subsequence) |
+| [0315-count-of-smaller-numbers-after-self](https://github.com/lokesh8577/LeetCode-Question-Solutions/tree/master/0315-count-of-smaller-numbers-after-self) |
 | [0322-coin-change](https://github.com/lokesh8577/LeetCode-Question-Solutions/tree/master/0322-coin-change) |
 | [0327-count-of-range-sum](https://github.com/lokesh8577/LeetCode-Question-Solutions/tree/master/0327-count-of-range-sum) |
 | [0334-increasing-triplet-subsequence](https://github.com/lokesh8577/LeetCode-Question-Solutions/tree/master/0334-increasing-triplet-subsequence) |
@@ -722,6 +723,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0300-longest-increasing-subsequence](https://github.com/lokesh8577/LeetCode-Question-Solutions/tree/master/0300-longest-increasing-subsequence) |
+| [0315-count-of-smaller-numbers-after-self](https://github.com/lokesh8577/LeetCode-Question-Solutions/tree/master/0315-count-of-smaller-numbers-after-self) |
 | [0327-count-of-range-sum](https://github.com/lokesh8577/LeetCode-Question-Solutions/tree/master/0327-count-of-range-sum) |
 | [0713-subarray-product-less-than-k](https://github.com/lokesh8577/LeetCode-Question-Solutions/tree/master/0713-subarray-product-less-than-k) |
 | [1004-max-consecutive-ones-iii](https://github.com/lokesh8577/LeetCode-Question-Solutions/tree/master/1004-max-consecutive-ones-iii) |
@@ -884,6 +886,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0053-maximum-subarray](https://github.com/lokesh8577/LeetCode-Question-Solutions/tree/master/0053-maximum-subarray) |
 | [0190-reverse-bits](https://github.com/lokesh8577/LeetCode-Question-Solutions/tree/master/0190-reverse-bits) |
 | [0191-number-of-1-bits](https://github.com/lokesh8577/LeetCode-Question-Solutions/tree/master/0191-number-of-1-bits) |
+| [0315-count-of-smaller-numbers-after-self](https://github.com/lokesh8577/LeetCode-Question-Solutions/tree/master/0315-count-of-smaller-numbers-after-self) |
 | [0327-count-of-range-sum](https://github.com/lokesh8577/LeetCode-Question-Solutions/tree/master/0327-count-of-range-sum) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/lokesh8577/LeetCode-Question-Solutions/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [3759-count-elements-with-at-least-k-greater-values](https://github.com/lokesh8577/LeetCode-Question-Solutions/tree/master/3759-count-elements-with-at-least-k-greater-values) |
@@ -1074,11 +1077,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Indexed Tree
 |  |
 | ------- |
+| [0315-count-of-smaller-numbers-after-self](https://github.com/lokesh8577/LeetCode-Question-Solutions/tree/master/0315-count-of-smaller-numbers-after-self) |
 | [0327-count-of-range-sum](https://github.com/lokesh8577/LeetCode-Question-Solutions/tree/master/0327-count-of-range-sum) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/lokesh8577/LeetCode-Question-Solutions/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 ## Segment Tree
 |  |
 | ------- |
+| [0315-count-of-smaller-numbers-after-self](https://github.com/lokesh8577/LeetCode-Question-Solutions/tree/master/0315-count-of-smaller-numbers-after-self) |
 | [0327-count-of-range-sum](https://github.com/lokesh8577/LeetCode-Question-Solutions/tree/master/0327-count-of-range-sum) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/lokesh8577/LeetCode-Question-Solutions/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/lokesh8577/LeetCode-Question-Solutions/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
@@ -1116,6 +1121,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Ordered Set
 |  |
 | ------- |
+| [0315-count-of-smaller-numbers-after-self](https://github.com/lokesh8577/LeetCode-Question-Solutions/tree/master/0315-count-of-smaller-numbers-after-self) |
 | [0327-count-of-range-sum](https://github.com/lokesh8577/LeetCode-Question-Solutions/tree/master/0327-count-of-range-sum) |
 | [0855-exam-room](https://github.com/lokesh8577/LeetCode-Question-Solutions/tree/master/0855-exam-room) |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/lokesh8577/LeetCode-Question-Solutions/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
@@ -1166,9 +1172,11 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Merge Sort
 |  |
 | ------- |
+| [0315-count-of-smaller-numbers-after-self](https://github.com/lokesh8577/LeetCode-Question-Solutions/tree/master/0315-count-of-smaller-numbers-after-self) |
 | [0327-count-of-range-sum](https://github.com/lokesh8577/LeetCode-Question-Solutions/tree/master/0327-count-of-range-sum) |
 ## Treap
 |  |
 | ------- |
+| [0315-count-of-smaller-numbers-after-self](https://github.com/lokesh8577/LeetCode-Question-Solutions/tree/master/0315-count-of-smaller-numbers-after-self) |
 | [0327-count-of-range-sum](https://github.com/lokesh8577/LeetCode-Question-Solutions/tree/master/0327-count-of-range-sum) |
 <!---LeetCode Topics End-->
