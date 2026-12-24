@@ -596,6 +596,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0149-max-points-on-a-line](https://github.com/lokesh8577/LeetCode-Question-Solutions/tree/master/0149-max-points-on-a-line) |
 | [0231-power-of-two](https://github.com/lokesh8577/LeetCode-Question-Solutions/tree/master/0231-power-of-two) |
 | [0279-perfect-squares](https://github.com/lokesh8577/LeetCode-Question-Solutions/tree/master/0279-perfect-squares) |
+| [0319-bulb-switcher](https://github.com/lokesh8577/LeetCode-Question-Solutions/tree/master/0319-bulb-switcher) |
 | [0342-power-of-four](https://github.com/lokesh8577/LeetCode-Question-Solutions/tree/master/0342-power-of-four) |
 | [0380-insert-delete-getrandom-o1](https://github.com/lokesh8577/LeetCode-Question-Solutions/tree/master/0380-insert-delete-getrandom-o1) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/lokesh8577/LeetCode-Question-Solutions/tree/master/0453-minimum-moves-to-equal-array-elements) |
@@ -1179,4 +1180,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0315-count-of-smaller-numbers-after-self](https://github.com/lokesh8577/LeetCode-Question-Solutions/tree/master/0315-count-of-smaller-numbers-after-self) |
 | [0327-count-of-range-sum](https://github.com/lokesh8577/LeetCode-Question-Solutions/tree/master/0327-count-of-range-sum) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/lokesh8577/LeetCode-Question-Solutions/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
